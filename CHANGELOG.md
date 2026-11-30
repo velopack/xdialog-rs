@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Changed
+
+- Dependencies: the lock file, including bytes 1.12.2, hashbrown 0.17.2, the regex crates
+  (1.13.2), pin-project 1.2.0 and zerocopy 0.8.64; xcap 0.9.10 (dev-dependency, macOS visual
+  tests only).
+
 ## 4.1.6
 
 ### Changed
