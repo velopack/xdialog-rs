@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 4.1.7
+
 ### Changed
 
 - Dependencies: the lock file, including bytes 1.12.2, hashbrown 0.17.2, the regex crates
