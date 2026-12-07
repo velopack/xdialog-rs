@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Changed
+
+- Dependencies: the lock file, including pin-project-lite 0.2.19 (0.2.18 was yanked for a
+  soundness bug), arrayvec 0.7.9, cc 1.12.0, clap 4.6.10, crc32fast 1.5.6, fearless_simd 1.3.0
+  and zerocopy 0.8.66; xcap 0.9.11 (dev-dependency, macOS visual tests only).
+
 ## 4.1.7
 
 ### Changed
