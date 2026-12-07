@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 4.1.8
+
 ### Changed
 
 - Dependencies: the lock file, including pin-project-lite 0.2.19 (0.2.18 was yanked for a
