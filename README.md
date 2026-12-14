@@ -34,7 +34,7 @@ update framework.
 Add the following to your `Cargo.toml`:
 ```toml
 [dependencies]
-xdialog = "4.1.8"
+xdialog = "4.1.9"
 ```
 
 Or, run the following command:

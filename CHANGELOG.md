@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 4.1.9
+
 ### Changed
 
 - Dependencies: the lock file, including serde 1.0.230 (1.0.229 was yanked), owned_ttf_parser
