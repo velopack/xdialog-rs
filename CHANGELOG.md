@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### Changed
+
+- Dependencies: the lock file, including serde 1.0.230 (1.0.229 was yanked), owned_ttf_parser
+  0.25.3 and ab_glyph 0.2.33 (owned_ttf_parser 0.25.1 was yanked for a soundness bug; Linux/BSD,
+  via winit's Wayland decorations), serde_json 1.0.157 (RUSTSEC-2026-0649, -0650 and -0659;
+  dev-dependency only), the accesskit crates (accesskit_winit 0.34.3), async-task 4.8.0,
+  polling 3.12.0 and memchr 2.8.4.
+
 ## 4.1.8
 
 ### Changed
