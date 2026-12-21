@@ -4109,7 +4109,7 @@ checksum = "083a6e8d274c0502e7dc9b37f9bc26fdaf666efc9002c38815ea50d19a179aac"
 
 [[package]]
 name = "xdialog"
-version = "4.1.9"
+version = "4.1.10"
 dependencies = [
  "accesskit",
  "accesskit_winit",

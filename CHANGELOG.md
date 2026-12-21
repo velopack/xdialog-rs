@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 4.1.10
+
 ### Changed
 
 - Dependencies (Linux/BSD software renderer): vello_cpu 0.5 and skrifa 0.50 (with glifo 0.6,
