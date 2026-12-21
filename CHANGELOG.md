@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+### Changed
+
+- Dependencies (Linux/BSD software renderer): vello_cpu 0.5 and skrifa 0.50 (with glifo 0.6,
+  vello_common 0.5 and read-fonts 0.47); skrifa 0.50 fixes a TrueType hinting bug (MIRP into the
+  twilight zone). The lock file, including ahash 0.8.17, cc 1.14.0, getrandom 0.4.4,
+  indexmap 2.15.0, socket2 0.6.7, tokio 1.54.2, tracing-core 0.1.37 and
+  unicode-segmentation 1.14.0.
+
 ## 4.1.9
 
 ### Changed
