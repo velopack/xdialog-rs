@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 4.1.11
+
 ### Security
 
 - Linux: zbus 5.19.1 (now the minimum), for RUSTSEC-2026-0724. Before 5.19.1, a D-Bus message
