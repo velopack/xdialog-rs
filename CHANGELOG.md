@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+### Security
+
+- Linux: zbus 5.19.1 (now the minimum), for RUSTSEC-2026-0724. Before 5.19.1, a D-Bus message
+  with an unknown header field or flag made zbus stop reading from the connection. That cut off
+  xdialog's appearance watcher (dark mode and accent colour, through the XDG desktop portal) and
+  AccessKit's AT-SPI connection.
+
+### Changed
+
+- Dependencies: the lock file, including async-io 2.7.0, cc 1.15.0, kurbo 0.13.2, libc 0.2.192,
+  smallvec 1.16.7, swash 0.2.11 (it now shares cosmic-text's skrifa, so skrifa 0.44 and
+  read-fonts 0.41 drop out), tracing 0.1.45 and zlib-rs 0.6.10.
+
 ## 4.1.10
 
 ### Changed

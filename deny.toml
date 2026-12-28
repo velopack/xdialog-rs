@@ -16,6 +16,12 @@ ignore = [
     "RUSTSEC-2026-0370",
     "RUSTSEC-2026-0371",
     "RUSTSEC-2026-0372",
+    # zbus: an unknown header field cuts the connection off. Fixed in zbus 5.19.1 (the zbus-5
+    # backport; its CHANGELOG cites this advisory), which we lock, but the advisory lists only
+    # >= 6.9.0 as patched so far. zbus 6.6.0 is only in xcap's tree (the macOS visual-regression
+    # dev-dependency: ashpd is Linux-only there), so it is never compiled. Drop this once the
+    # advisory lists 5.19.1 and the zbus 6 in the lock file is >= 6.9.0.
+    "RUSTSEC-2026-0724",
 ]
 
 [licenses]
