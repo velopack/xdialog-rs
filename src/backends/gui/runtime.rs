@@ -242,7 +242,14 @@ impl Runtime {
             }
             WindowEvent::Resized(s) => w.dialog.resized([s.width, s.height]),
             // winit keeps the logical size itself; the following `Resized` has the new size.
-            WindowEvent::ScaleFactorChanged { scale_factor, .. } => w.dialog.scale_changed(*scale_factor),
+            WindowEvent::ScaleFactorChanged { scale_factor, inner_size_writer } => {
+                if cfg!(windows) {
+                    // winit derives the window's new size from its client area, which is one pixel
+                    // lower (`keep_client_inside`): without this every change would shrink it.
+                    let _ = inner_size_writer.clone().request_inner_size(w.dialog.physical_size(*scale_factor).into());
+                }
+                w.dialog.scale_changed(*scale_factor);
+            }
             WindowEvent::CloseRequested => w.dialog.finish(XDialogResult::WindowClosed),
             WindowEvent::ThemeChanged(_) => w.dialog.refresh_appearance(),
             _ => {
@@ -450,7 +457,10 @@ impl Runtime {
         // `Destroyed` must still be recognised as xdialog's.
         self.retired.push((window.id(), false));
         #[cfg(windows)]
-        super::platform_win::set_dark_titlebar(&window, dark);
+        {
+            super::platform_win::keep_client_inside(&window);
+            super::platform_win::set_dark_titlebar(&window, dark);
+        }
 
         // AccessKit needs its adapter before the window is first shown.
         let inbox = self.inbox.clone();
