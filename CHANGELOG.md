@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Fixed
+
+- Windows: drawn dialogs (Fluent, Ubuntu, macOS looks) stayed blank in Windows Sandbox with a
+  virtualized GPU (vGPU), although their buttons worked. The client area of the window reached one
+  pixel below the window, and nothing Direct2D presented to it got on the screen.
+
 ## 4.1.11
 
 ### Security

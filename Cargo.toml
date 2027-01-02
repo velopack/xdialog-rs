@@ -167,6 +167,10 @@ name = "builder"
 harness = false
 
 [[test]]
+name = "client_area"
+harness = false
+
+[[test]]
 name = "visual_regression"
 harness = false
 
@@ -209,6 +213,7 @@ x11rb = "0.14.0"
 windows = { version = "=0.62.2", features = [
     "Win32_Foundation",
     "Win32_UI_WindowsAndMessaging",
+    "Win32_UI_HiDpi",
     "Win32_Graphics_Gdi",
 ] }
 
